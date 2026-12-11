@@ -28,12 +28,12 @@ I build things that probably should have stayed side projects: an LLM agent that
 ### Play-by-play
 
 <!--PBP:START-->
+- `DEC 11` takes a shift in [Puckquake](https://github.com/yasher3413/Puckquake). *the rink goes quiet. in a good way.*
+- `DEC 10` takes a shift in [Pitchquake](https://github.com/yasher3413/Pitchquake). *refs are reviewing it. it stands.*
 - `DEC 03` kills the penalty, closes issue #7 in [twig](https://github.com/yasher3413/twig). *you cannot teach that.*
 - `DEC 03` kills the penalty, closes issue #8 in [twig](https://github.com/yasher3413/twig). *textbook. absolutely textbook.*
 - `DEC 02` scouting [iptv](https://github.com/iptv-org/iptv). *the rink goes quiet. in a good way.*
 - `NOV 30` throws deep, opens PR #1 in [Puckquake](https://github.com/yasher3413/Puckquake). *he's been doing this all season, folks.*
-- `NOV 25` takes a shift in [Puckquake](https://github.com/yasher3413/Puckquake). *the booth is speechless.*
-- `NOV 18` takes a shift in [openclaw](https://github.com/yasher3413/openclaw). *somewhere, a Leafs fan weeps. it's him.*
 <!--PBP:END-->
 
 <sub>Called automatically from my public GitHub activity every few hours. The counters on the whiteboard update too, sadly.</sub>
