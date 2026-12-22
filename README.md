@@ -28,7 +28,7 @@ I build things that probably should have stayed side projects: an LLM agent that
 ### Play-by-play
 
 <!--PBP:START-->
-- `DEC 15` takes a shift in [Puckquake](https://github.com/yasher3413/Puckquake). *crowd goes mild.*
+- `DEC 21` takes a shift in [Puckquake](https://github.com/yasher3413/Puckquake). *refs are reviewing it. it stands.*
 - `DEC 11` draws up a new play, `puckquake-first`, in [yashgandhi-website](https://github.com/yasher3413/yashgandhi-website). *he's been doing this all season, folks.*
 - `DEC 10` takes a shift in [Pitchquake](https://github.com/yasher3413/Pitchquake). *textbook. absolutely textbook.*
 - `DEC 11` takes a shift in [yashgandhi-website](https://github.com/yasher3413/yashgandhi-website). *the bench is on its feet.*
